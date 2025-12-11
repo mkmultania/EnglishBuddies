@@ -1,0 +1,8 @@
+{
+  "name": "LinguaLink AI",
+  "description": "Connect with AI-powered virtual strangers for immersive English conversation practice via text, audio, and video.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
